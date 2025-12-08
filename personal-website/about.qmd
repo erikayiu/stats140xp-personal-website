@@ -1,0 +1,9 @@
+---
+title: "About"
+---
+
+I’m a senior at UCLA studying Statistics and Data Science with a strong interest in analytics, financial operations, and data-driven problem solving. I’ve explored these interests through roles in banking, aviation operations, and university financial services, where I worked on process improvement, compliance, and data analysis projects.
+
+I am especially interested in applying statistical and computational tools to solve real-world challenges, whether that involves building predictive models, exploring large datasets, or improving operational efficiency. Through coursework and experience, I have worked extensively with R, Excel, and SAP, and I enjoy turning complex information into insights that guide decisions.
+
+I’m currently pursuing roles in data analytics, financial operations, and business strategy, where I can continue growing my technical skills while contributing meaningful insights to organizations.

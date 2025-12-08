@@ -1,0 +1,39 @@
+---
+title: "Erika Yiu"
+about:
+  template: trestles
+  image: Headshot.jpg
+  links:
+    - icon: github
+      text: GitHub
+      url: "https://github.com/erikayiu"
+    - icon: linkedin
+      text: LinkedIn
+      url: "https://www.linkedin.com/in/erika-yiu-0a0b24264/"
+    - icon: envelope
+      text: Email
+      url: "mailto:eyiu3233@g.ucla.edu"
+    - text: Resume
+      url: "Resume.pdf"
+      
+toc: false
+---
+
+## Introduction
+
+Hello, my name is Erika Yiu, and I am a Statistics and Data Science major with an Accounting minor at UCLA.
+I’m passionate about using quantitative tools to understand real-world problems, especially in finance, operations, and data-driven decision making. I enjoy working on projects that blend statistical modeling, analytics, and clear communication.
+
+## Education
+University of California Los Angeles | B.S. Statistics and Data Science | Sept 2022 - June 2026
+
+## Work Experience
+Los Angeles Unified School District | Accounting Intern | Aug 2025 - Present
+
+Student Government Accounting | Accounting Admin | Nov 2024 - Present
+
+United Airlines | Business Operations Intern | June 2024 - Sept 2024
+
+LA Harbor Community College | Statistics 1 Teaching Assistant | Sept 2023 - June 2024
+
+MySchoolMarket | Business Development Intern | Jan 2023 - Aug 2023

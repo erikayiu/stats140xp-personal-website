@@ -1,0 +1,7 @@
+---
+title: "Projects"
+---
+
+## Stats 140XP Final Project
+
+Here is my [final project](projects_files/Stats 140XP Final Project.pdf)

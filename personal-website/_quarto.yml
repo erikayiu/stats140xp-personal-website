@@ -1,0 +1,27 @@
+project:
+  type: website
+  resources:
+    - Resume.pdf
+    - Stats 140XP Final Project.pdf
+website:
+  title: "Erika Yiu"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About
+      - href: projects.qmd
+        text: Projects
+
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: styles.css
+    toc: true
+
+editor: visual
+
